@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "settings": {
+    "quality": "high",
+    "speed_scale": 1.0,
+    "show_fps": true,
+    "colorblind": false
+  },
+  "best": {
+    "EASY": 0,
+    "NORMAL": 0,
+    "HARD": 240
+  },
+  "last_difficulty": "HARD"
+}
